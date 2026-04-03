@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/FinFlow/static/css/main.c8e8bb09.css",
+    "main.js": "/FinFlow/static/js/main.aab5a916.js",
+    "static/js/488.f8eb418b.chunk.js": "/FinFlow/static/js/488.f8eb418b.chunk.js",
+    "index.html": "/FinFlow/index.html",
+    "main.c8e8bb09.css.map": "/FinFlow/static/css/main.c8e8bb09.css.map",
+    "main.aab5a916.js.map": "/FinFlow/static/js/main.aab5a916.js.map",
+    "488.f8eb418b.chunk.js.map": "/FinFlow/static/js/488.f8eb418b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c8e8bb09.css",
+    "static/js/main.aab5a916.js"
+  ]
+}
