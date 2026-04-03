@@ -1,6 +1,6 @@
 import React from 'react';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, PieChart, Pie, Cell } from 'recharts';
-
+import Transactions from './Transactions';
 // --- FAKE MOCK DATA ---
 const balanceData = [
   { name: 'Jan', balance: 4000 },
@@ -93,6 +93,7 @@ const Dashboard = ({ role }) => {
           </div>
         </div>
       </div>
+       <Transactions role={role} />
     </div>
   );
 };
