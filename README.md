@@ -25,5 +25,7 @@ To run this project locally on your machine, follow these steps:
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-link-here>
+   git clone: [Github](https://github.com/shishupalsahu/FinFlow)
    cd finflow
+   npm install
+   npm start
